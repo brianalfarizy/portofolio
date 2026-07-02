@@ -27,10 +27,10 @@ export default function BeyondEngineering() {
             </h3>
             <p className="text-stone-500 leading-relaxed">
               Before diving into industrial engineering, I spent time on stage as
-              part of a theater performance in high school — an experience that
+              part of a theater performance in high school, an experience that
               sharpened my confidence, creativity, and ability to communicate in
               front of an audience. The performance gained significant attention
-              and was watched by many viewers online.
+              online, surpassing 170K views.
             </p>
           </div>
 

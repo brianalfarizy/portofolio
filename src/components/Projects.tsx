@@ -23,6 +23,11 @@ function ProjectCard({ project, delay }: { project: typeof projects[0]; delay: n
         </div>
       </div>
       <div className="p-5 flex flex-col flex-1">
+        {"subtitle" in project && project.subtitle && (
+          <span className="text-xs font-medium text-purple-600 uppercase tracking-wide mb-1">
+            {project.subtitle}
+          </span>
+        )}
         <div className="flex items-start justify-between mb-2 gap-2">
           <h3 className="font-semibold text-stone-900 leading-snug">{project.title}</h3>
           {project.status && (
